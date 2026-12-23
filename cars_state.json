@@ -1,7 +1,7 @@
 {
   "https://lostark.pl/autopark/list?brand=36": {
-    "problems": 2,
-    "notified": false,
+    "problems": 3,
+    "notified": true,
     "cars": {
       "1796029004": {
         "title": "Ford Focus II Turnier (DA_, FFS, DS) 2004 - 2012",
