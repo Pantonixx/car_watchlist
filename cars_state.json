@@ -39,15 +39,6 @@
         ],
         "url": "https://lostark.pl/autopark/1795008366"
       },
-      "1795777140": {
-        "title": "Ford Mondeo III Turnier (BWY) 2000 - 2007",
-        "subtitle": "2.0 16V TDDi / TDCi 85 kW [115 KM] olej napędowy 2000 - 2007",
-        "chips": [
-          "Rocznik 2001",
-          "Diesel"
-        ],
-        "url": "https://lostark.pl/autopark/1795777140"
-      },
       "1797253651": {
         "title": "Ford Galaxy I (WGR) 1995 - 2006",
         "subtitle": "1.9 TDI 85 kW [115 KM] olej napędowy 2000 - 2006",
@@ -101,6 +92,15 @@
           "Diesel"
         ],
         "url": "https://lostark.pl/autopark/1796994144"
+      },
+      "1797852250": {
+        "title": "Ford Mondeo III Turnier (BWY) 2000 - 2007",
+        "subtitle": "1.8 16V 81 kW [110 KM] benzyna 2000 - 2007",
+        "chips": [
+          "Rocznik 2001",
+          "Benzyna"
+        ],
+        "url": "https://lostark.pl/autopark/1797852250"
       }
     }
   }
